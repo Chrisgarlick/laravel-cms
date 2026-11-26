@@ -5,7 +5,7 @@ serving.
 
 Built to run a real site on a 1 vCPU / 1GB droplet without the origin ever being the
 bottleneck. Full design rationale, the phase roadmap and the build log for each phase live in
-`laravel_cms_plan.md` in the application repo (`~/Herd/portfolio`).
+`laravel_cms_plan.md` in the application repo (`~/dev/chris/portfolio`).
 
 ## The idea in one paragraph
 

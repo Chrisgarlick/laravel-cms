@@ -22,4 +22,4 @@ else
 fi
 
 echo
-echo "Ready. npm run dev for the admin (HMR on :5174); ~/Herd/portfolio/bin/link-cms runs the site on this copy."
+echo "Ready. npm run dev for the admin (HMR on :5174); ~/dev/chris/portfolio/bin/link-cms runs the site on this copy."
